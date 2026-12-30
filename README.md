@@ -1,6 +1,6 @@
 ![tarpit-logo](tarpit-logo.png)
 
-# Tarpit Java
+## Tarpit Java
 ### A web application seeded with vulnerabilities, rootkits, backdoors and data leaks
 
 Tarpit is a Java web application that is seeded with vulnerable conditions (OWASP based, Business Logic Flaws, Rootkits and Data Leaks). Its main goal is to be an aid for security professionals to test with [Ocular](https://ocular.shiftleft.io), help web developers better understand the processes of securing web applications.
